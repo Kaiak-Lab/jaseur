@@ -1,0 +1,12 @@
+Jaseur
+Copyright 2026 Kaiak
+
+Le code est sous licence Apache 2.0 (voir LICENSE).
+
+Le nom « Jaseur », le nom « Kaiak », le logo et les illustrations de l'oiseau
+(dossiers assets/, desktop/ui/img/ et desktop/src-tauri/icons/) ne sont pas
+couverts par cette licence. Tous les droits sont réservés. Une version modifiée
+et redistribuée doit porter un autre nom et d'autres images.
+
+The source code is licensed under Apache 2.0. The names "Jaseur" and "Kaiak",
+the logo and the bird artwork are not: all rights reserved.

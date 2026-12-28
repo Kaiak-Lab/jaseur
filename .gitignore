@@ -1,0 +1,15 @@
+.env
+__pycache__/
+.venv/
+recordings/
+*.wav
+desktop/target/
+desktop/src-tauri/gen/
+
+# Downloaded by desktop/fetch-sherpa.ps1
+desktop/vendor/
+# Local benchmarks, not published
+bench/
+# The synthetic clip the app times models with
+!desktop/src-tauri/essai.wav
+*.log

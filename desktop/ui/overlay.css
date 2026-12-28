@@ -1,0 +1,41 @@
+html, body { margin: 0; height: 100%; background: transparent; overflow: hidden; user-select: none; }
+body { display: flex; align-items: flex-end; justify-content: flex-end; padding: 0 8px 10px; font: 14px/1.35 var(--font-body); color: #c3cdd3; }
+
+.bubble { display: flex; align-items: center; gap: 14px; max-width: 100%; padding: 12px 18px 12px 12px; border: 1px solid #52636f; border-radius: 16px; background: #33424e; box-shadow: 0 6px 14px rgb(0 0 0 / .25); }
+.text { display: flex; flex-direction: column; min-width: 0; }
+strong { font: 700 17px/1.25 var(--font-display); color: var(--white); }
+
+.meta { display: none; flex-direction: column; align-items: flex-end; gap: 6px; }
+body:is([data-etat="ecoute"], [data-etat="ecrit"]) .meta { display: flex; }
+body:is([data-etat="ecoute"], [data-etat="ecrit"]) .bubble { width: 100%; }
+body:is([data-etat="ecoute"], [data-etat="ecrit"]) .text { flex: 1; }
+.time { display: flex; align-items: center; gap: 7px; font: 700 20px/1 var(--font-body); color: var(--white); font-variant-numeric: tabular-nums; }
+.time i { width: 10px; height: 10px; border-radius: 50%; background: var(--coral); }
+body[data-etat="ecrit"] .time i { background: var(--sun); }
+kbd { padding: 2px 8px; border-radius: 6px; background: #465663; font: 12px/1.4 var(--font-body); white-space: nowrap; }
+
+/* The words as they are heard: two lines, the oldest ones leave at the top. */
+body.talking .bubble { width: 100%; }
+body.talking .text { flex: 1; }
+body.talking #detail { display: none; }
+#live { display: flex; flex-direction: column; justify-content: flex-end; max-height: 2.7em; overflow: hidden; }
+#live p { flex-shrink: 0; margin: 0; }
+#said { color: var(--white); }
+#guess { color: #a9b7bf; }
+
+/* One picture of the bird per state; while listening, the two frames follow the voice. */
+.bird { flex: 0 0 auto; }
+.bird img { display: none; height: 56px; }
+body[data-etat="ecoute"]:not(.loud) .listen-1,
+body[data-etat="ecoute"].loud .listen-2,
+body[data-etat="ecrit"] .writing,
+body[data-etat="colle"] .done,
+body:is([data-etat="vide"], [data-etat="erreur"]) .idle { display: block; }
+body[data-etat="ecrit"] .writing { animation: bob .9s ease-in-out infinite; }
+@keyframes bob { 50% { transform: translateY(-4px); } }
+
+body[data-etat="erreur"] .bubble { background: #6b3125; border-color: var(--coral); color: #ffe2da; }
+
+@media (prefers-reduced-motion: reduce) {
+  body[data-etat="ecrit"] .writing { animation: none; }
+}

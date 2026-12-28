@@ -1,0 +1,28 @@
+/* Charte Kaiak : valeurs reprises de kaiak-design-system/tokens.css. */
+@font-face { font-family: "Shantell Sans"; src: url("fonts/shantell-sans-var.woff2") format("woff2"); font-weight: 400 800; }
+@font-face { font-family: "Atkinson Hyperlegible"; src: url("fonts/atkinson-hyperlegible-400.woff2") format("woff2"); font-weight: 400; }
+@font-face { font-family: "Atkinson Hyperlegible"; src: url("fonts/atkinson-hyperlegible-700.woff2") format("woff2"); font-weight: 700; }
+
+:root {
+  --ink: #13294b;
+  --blue: #1d4e89;
+  --text: #2e3f57;
+  --muted: #46586e;
+  --logo-navy: #182f56;
+  --sky: #eaf4fb;
+  --sky-2: #bfddf1;
+  --water: #7fb3d8;
+  --white: #ffffff;
+  --sun: #f7c548;
+  --sun-paper: #fff3c4;
+  --sun-ink: #6b4200;
+  --coral: #ee7a5b;
+  --coral-paper: #fde3da;
+  --coral-ink: #9a3412;
+  --signal-green: #5e9e7a;
+  --font-display: "Shantell Sans", system-ui, sans-serif;
+  --font-body: "Atkinson Hyperlegible", "Segoe UI", system-ui, sans-serif;
+}
+
+* { box-sizing: border-box; }
+[hidden] { display: none !important; }

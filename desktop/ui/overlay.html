@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="fr-CA">
+<meta charset="utf-8">
+<title>Jaseur : indicateur</title>
+<link rel="stylesheet" href="base.css">
+<link rel="stylesheet" href="overlay.css">
+<body data-etat="ecoute">
+  <div class="bubble" role="status">
+    <div class="bird">
+      <img class="listen-1" src="img/anim-1.png" alt="">
+      <img class="listen-2" src="img/anim-2.png" alt="">
+      <img class="writing" src="img/loading.png" alt="">
+      <img class="done" src="img/done.png" alt="">
+      <img class="idle" src="img/idle.png" alt="">
+    </div>
+    <div class="text">
+      <strong id="title">Je t'écoute</strong>
+      <span id="detail">Relâche quand tu as fini.</span>
+      <div id="live" hidden><p><span id="said"></span> <span id="guess"></span></p></div>
+    </div>
+    <div class="meta">
+      <span class="time"><span id="time">0:00</span><i></i></span>
+      <kbd id="shortcut"></kbd>
+    </div>
+  </div>
+  <script src="i18n.js"></script>
+  <script src="overlay.js"></script>
+</body>
+</html>
