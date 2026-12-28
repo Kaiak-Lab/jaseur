@@ -23,7 +23,7 @@ Code : `core/src/local.rs` (découpage aux pauses d'après le volume, puis trans
 Essai sur des fichiers WAV : `cargo run --release -p dictee-core --example local -- DOSSIER_MODELE a.wav`.
 
 La prise en charge de Cohere 2.0 n'est pas encore dans une version publiée de sherpa-onnx : on lie la
-version de développement du 2026-12-23. `fetch-sherpa.ps1` la refusera dès qu'elle sera remplacée en
+version de développement du 2026-12-28. `fetch-sherpa.ps1` la refusera dès qu'elle sera remplacée en
 amont ; garder `vendor/` ou passer à la première version publiée après la 2.0.4.
 
 ## Ponctuation et hésitations

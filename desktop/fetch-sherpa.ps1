@@ -3,7 +3,7 @@
 # point $url at it, update $sha256 and the crate version in core\Cargo.toml.
 $ErrorActionPreference = 'Stop'
 $url = 'https://github.com/k2-fsa/sherpa-onnx/releases/download/nightly/sherpa-onnx-nightly-windows-x64-shared.tar.bz2'
-$sha256 = '38f8b1b6c8062af8d39f7e6b3a8e5490cd1ec9fc2ea5fed55cc84e0ab4c1d98e'  # build of 2026-12-23
+$sha256 = '693f7d95c6f4eb9309aaab5acb468f40b75f6546751c3739108a3d5a2d1e07f2'  # build of 2026-12-28
 $lib = Join-Path $PSScriptRoot 'vendor\sherpa\lib'
 $work = Join-Path $env:TEMP "sherpa-$([guid]::NewGuid())"
 New-Item -ItemType Directory -Force $work, $lib | Out-Null
