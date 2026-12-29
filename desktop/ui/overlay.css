@@ -30,7 +30,8 @@ body[data-etat="ecoute"]:not(.loud) .listen-1,
 body[data-etat="ecoute"].loud .listen-2,
 body[data-etat="ecrit"] .writing,
 body[data-etat="colle"] .done,
-body:is([data-etat="vide"], [data-etat="erreur"]) .idle { display: block; }
+body[data-etat="vide"] .empty,
+body[data-etat="erreur"] .error { display: block; }
 body[data-etat="ecrit"] .writing { animation: bob .9s ease-in-out infinite; }
 @keyframes bob { 50% { transform: translateY(-4px); } }
 

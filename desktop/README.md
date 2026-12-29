@@ -37,6 +37,8 @@ Deux réglages de la page « IA », activés au départ :
 ## Premier lancement
 Raccourci F9 par défaut. Une introduction (`ui/onboarding.js`) propose le modèle recommandé
 et montre le raccourci ; elle se rouvre depuis « Réglages ».
+Pendant le téléchargement, un oiseau attend sur la barre de progression, puis s'envole
+(`ui/envol.js`, un dessin sur canevas) ; il reste immobile si Windows réduit les animations.
 
 ## Modèles
 La page « IA » propose Cohere nano (défaut) et Parakeet v3, selon la mémoire et les cœurs du PC, puis

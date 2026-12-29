@@ -86,6 +86,7 @@ pre { margin: 12px 0 0; padding: 12px 14px; min-height: 44px; border-radius: 10p
 footer { font-size: 13px; color: var(--soft); }
 
 .drop { border: 2px dashed var(--line); text-align: center; }
+.drop img { display: block; margin: 0 auto 8px; height: 112px; width: auto; }
 .hint { font-size: 13px; color: var(--soft); }
 #file-progress { width: 100%; margin-bottom: 10px; accent-color: var(--teal); }
 .actions { display: flex; gap: 10px; margin-top: 12px; }
@@ -104,6 +105,8 @@ footer { font-size: 13px; color: var(--soft); }
 .welcome-card section { min-height: 330px; }
 .welcome-card .model { background: var(--white); }
 .welcome-card progress { width: 100%; accent-color: var(--teal); }
+#welcome-progress { margin-top: 88px; } /* room for the bird (envol.js) */
+.bird-canvas { position: fixed; inset: 0; z-index: 20; width: 100%; height: 100%; pointer-events: none; }
 .welcome-nav { display: flex; gap: 10px; align-items: center; margin-top: 16px; }
 .welcome-nav .dots { flex: 1; display: flex; gap: 6px; justify-content: center; }
 .dots span { width: 8px; height: 8px; border-radius: 50%; background: var(--line); }

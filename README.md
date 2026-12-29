@@ -1,5 +1,7 @@
 # Jaseur
 
+![Jaseur : Parle, c'est écrit.](assets/jaseur-banner.png)
+
 Dictée vocale pour Windows, par Kaiak. On maintient une touche (F9), on parle, on relâche : le texte
 s'écrit à l'endroit du curseur, dans n'importe quelle application.
 
